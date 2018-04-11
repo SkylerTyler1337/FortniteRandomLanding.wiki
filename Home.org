@@ -1,16 +1,30 @@
-`<img src="https://purepng.com/public/uploads/large/purepng.com-fortnite-logo-black-and-whitefortnitefortnite-battle-royalegameslogos-691522709171yxrho.png alt="Fortnite Logo">`
+* Fortnite Battle Royale: Landing Randomizer
 
 Need help on how to run the Fortnite Random Landing Program. (It's not really a program). But its a very easy application that allows you to pick a random using two different types of locations. 
 
 
 * Unnamed Locations
-. . Factories 
 
-----
+* Factories
+ 
+* New Factories
+
+*  Ghost Town
+
+*  Cargo
+
+*  Prison
 
 ----
 
 * Named Locations
+. . Fatal Fields
+. . Anarchy Acres
+. . Greasy Grove
+. . Shifty Shafts
+. . Tilted Towers
+. . Retail Row
+. . 
 
 
 
