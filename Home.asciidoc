@@ -1,0 +1,9 @@
+Need help on how to run the Fortnite Random Landing Program. (It's not really a program). But its a very easy application that allows you to pick a random using two different types of locations. 
+
+
+* Unnamed Locations
+* Named Locations
+
+
+
+
